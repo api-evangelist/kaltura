@@ -78,7 +78,6 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Analytics API](https://apis.io/apis/kaltura/kaltura-analytics-api/) — api for getting analytics data
 - [Kaltura Annotation API](https://apis.io/apis/kaltura/kaltura-annotation-api/) — Annotation service - Video Annotation
 - [Kaltura Announcement API](https://apis.io/apis/kaltura/kaltura-announcement-api/) — The announcement API from Kaltura — 6 operation(s) for announcement.
-- [Kaltura App Token API](https://apis.io/apis/kaltura/kaltura-apptoken-api/) — The appToken API from Kaltura — 6 operation(s) for apptoken.
 - [Kaltura Aspera API](https://apis.io/apis/kaltura/kaltura-aspera-api/) — Aspera service
 - [Kaltura Asset API](https://apis.io/apis/kaltura/kaltura-asset-api/) — The asset API from Kaltura — 9 operation(s) for asset.
 - [Kaltura Asset Comment API](https://apis.io/apis/kaltura/kaltura-assetcomment-api/) — The assetComment API from Kaltura — 2 operation(s) for assetcomment.
@@ -135,7 +134,6 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Double Click API](https://apis.io/apis/kaltura/kaltura-doubleclick-api/) — DoubleClick Service
 - [Kaltura Drm License Access API](https://apis.io/apis/kaltura/kaltura-drmlicenseaccess-api/) — Retrieve information and invoke actions on Flavor Asset
 - [Kaltura Drm Policy API](https://apis.io/apis/kaltura/kaltura-drmpolicy-api/) — The drmPolicy API from Kaltura — 5 operation(s) for drmpolicy.
-- [Kaltura Drm Profile API](https://apis.io/apis/kaltura/kaltura-drmprofile-api/) — The drmProfile API from Kaltura — 7 operation(s) for drmprofile.
 - [Kaltura Drop Folder API](https://apis.io/apis/kaltura/kaltura-dropfolder-api/) — DropFolder service lets you create and manage drop folders
 - [Kaltura Drop Folder File API](https://apis.io/apis/kaltura/kaltura-dropfolderfile-api/) — DropFolderFile service lets you create and manage drop folder files
 - [Kaltura Email API](https://apis.io/apis/kaltura/kaltura-email-api/) — The email API from Kaltura — 1 operation(s) for email.
@@ -190,7 +188,6 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Metadata Batch API](https://apis.io/apis/kaltura/kaltura-metadatabatch-api/) — The metadataBatch API from Kaltura — 2 operation(s) for metadatabatch.
 - [Kaltura Metadata Profile API](https://apis.io/apis/kaltura/kaltura-metadataprofile-api/) — Metadata Profile service
 - [Kaltura Ndn API](https://apis.io/apis/kaltura/kaltura-ndn-api/) — Ndn Service
-- [Kaltura Notification API](https://apis.io/apis/kaltura/kaltura-notification-api/) — The notification API from Kaltura — 5 operation(s) for notification.
 - [Kaltura Notifications Partner Settings API](https://apis.io/apis/kaltura/kaltura-notificationspartnersettings-api/) — The notificationsPartnerSettings API from Kaltura — 2 operation(s) for notificationspartnersettings.
 - [Kaltura Notifications Settings API](https://apis.io/apis/kaltura/kaltura-notificationssettings-api/) — The notificationsSettings API from Kaltura — 3 operation(s) for notificationssettings.
 - [Kaltura Oss Adapter Profile API](https://apis.io/apis/kaltura/kaltura-ossadapterprofile-api/) — The ossAdapterProfile API from Kaltura — 6 operation(s) for ossadapterprofile.
@@ -222,16 +219,13 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Region API](https://apis.io/apis/kaltura/kaltura-region-api/) — The region API from Kaltura — 1 operation(s) for region.
 - [Kaltura Registry Settings API](https://apis.io/apis/kaltura/kaltura-registrysettings-api/) — The registrySettings API from Kaltura — 1 operation(s) for registrysettings.
 - [Kaltura Reminder API](https://apis.io/apis/kaltura/kaltura-reminder-api/) — The reminder API from Kaltura — 4 operation(s) for reminder.
-- [Kaltura Report API](https://apis.io/apis/kaltura/kaltura-report-api/) — The report API from Kaltura — 12 operation(s) for report.
 - [Kaltura Response Profile API](https://apis.io/apis/kaltura/kaltura-responseprofile-api/) — Manage response profiles
 - [Kaltura Scheduled Task Profile API](https://apis.io/apis/kaltura/kaltura-scheduledtaskprofile-api/) — Schedule task service lets you create and manage scheduled task profiles
 - [Kaltura Schedule Event API](https://apis.io/apis/kaltura/kaltura-scheduleevent-api/) — The ScheduleEvent service enables you to create and manage (update, delete, retrieve, etc.) scheduled recording events.
 - [Kaltura Schedule Event Resource API](https://apis.io/apis/kaltura/kaltura-scheduleeventresource-api/) — The ScheduleEventResource service enables you create and manage (update, delete, retrieve, etc.) the connections between recording events and the resources…
 - [Kaltura Schedule Resource API](https://apis.io/apis/kaltura/kaltura-scheduleresource-api/) — The ScheduleResource service enables you to create and manage (update, delete, retrieve, etc.) the resources required for scheduled events (cameras, capture…
 - [Kaltura Schema API](https://apis.io/apis/kaltura/kaltura-schema-api/) — Expose the schema definitions for syndication MRSS, bulk upload XML and other schema types.
-- [Kaltura Search History API](https://apis.io/apis/kaltura/kaltura-searchhistory-api/) — The searchHistory API from Kaltura — 5 operation(s) for searchhistory.
 - [Kaltura Series Recording API](https://apis.io/apis/kaltura/kaltura-seriesrecording-api/) — The seriesRecording API from Kaltura — 7 operation(s) for seriesrecording.
-- [Kaltura Session API](https://apis.io/apis/kaltura/kaltura-session-api/) — The session API from Kaltura — 8 operation(s) for session.
 - [Kaltura Sharepoint Extension API](https://apis.io/apis/kaltura/kaltura-sharepointextension-api/) — Kaltura Sharepoint Extension Service
 - [Kaltura Social API](https://apis.io/apis/kaltura/kaltura-social-api/) — The social API from Kaltura — 8 operation(s) for social.
 - [Kaltura Social Action API](https://apis.io/apis/kaltura/kaltura-socialaction-api/) — The socialAction API from Kaltura — 3 operation(s) for socialaction.
@@ -244,9 +238,7 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Subscription Set API](https://apis.io/apis/kaltura/kaltura-subscriptionset-api/) — The subscriptionSet API from Kaltura — 5 operation(s) for subscriptionset.
 - [Kaltura Synacor Hbo API](https://apis.io/apis/kaltura/kaltura-synacorhbo-api/) — Synacor HBO Service
 - [Kaltura Syndication Feed API](https://apis.io/apis/kaltura/kaltura-syndicationfeed-api/) — Add & Manage Syndication Feeds
-- [Kaltura System API](https://apis.io/apis/kaltura/kaltura-system-api/) — The system API from Kaltura — 5 operation(s) for system.
 - [Kaltura System Partner API](https://apis.io/apis/kaltura/kaltura-systempartner-api/) — System partner service
-- [Kaltura Tag API](https://apis.io/apis/kaltura/kaltura-tag-api/) — The tag API from Kaltura — 7 operation(s) for tag.
 - [Kaltura Thumb Asset API](https://apis.io/apis/kaltura/kaltura-thumbasset-api/) — Retrieve information and invoke actions on Thumb Asset
 - [Kaltura Thumbnail API](https://apis.io/apis/kaltura/kaltura-thumbnail-api/) — The thumbnail API from Kaltura — 1 operation(s) for thumbnail.
 - [Kaltura Thumb Params API](https://apis.io/apis/kaltura/kaltura-thumbparams-api/) — Add & Manage Thumb Params
@@ -260,7 +252,6 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Unicorn API](https://apis.io/apis/kaltura/kaltura-unicorn-api/) — Unicorn Service
 - [Kaltura Unified Payment API](https://apis.io/apis/kaltura/kaltura-unifiedpayment-api/) — The unifiedPayment API from Kaltura — 1 operation(s) for unifiedpayment.
 - [Kaltura Upload API](https://apis.io/apis/kaltura/kaltura-upload-api/) — The upload API from Kaltura — 2 operation(s) for upload.
-- [Kaltura Upload Token API](https://apis.io/apis/kaltura/kaltura-uploadtoken-api/) — The uploadToken API from Kaltura — 5 operation(s) for uploadtoken.
 - [Kaltura User API](https://apis.io/apis/kaltura/kaltura-user-api/) — Manage partner users on Kaltura's side The userId in kaltura is the unique ID in the partner's system, and the [partnerId,Id] couple are unique key in…
 - [Kaltura User Asset Rule API](https://apis.io/apis/kaltura/kaltura-userassetrule-api/) — The userAssetRule API from Kaltura — 1 operation(s) for userassetrule.
 - [Kaltura User Assets List Item API](https://apis.io/apis/kaltura/kaltura-userassetslistitem-api/) — The userAssetsListItem API from Kaltura — 3 operation(s) for userassetslistitem.
@@ -281,31 +272,34 @@ Everything profiled for Kaltura is published on APIs.io rather than in this repo
 - [Kaltura Zoom Vendor API](https://apis.io/apis/kaltura/kaltura-zoomvendor-api/) — The zoomVendor API from Kaltura — 9 operation(s) for zoomvendor.
 - [Kaltura Access Control API](https://apis.io/apis/kaltura/kaltura-access-control-api/) — Add & Manage Access Controls
 - [Kaltura Admin User API](https://apis.io/apis/kaltura/kaltura-admin-user-api/) — Manage details for the administrative user
+- [Kaltura App Token API](https://apis.io/apis/kaltura/kaltura-apptoken-api/) — The appToken API from Kaltura, for apptoken.
 - [Kaltura Audit Trail API](https://apis.io/apis/kaltura/kaltura-audit-trail-api/) — The Audit Trail service allows you to keep track of changes made to various Kaltura objects. This service is disabled by default.
+- [Kaltura Drm Profile API](https://apis.io/apis/kaltura/kaltura-drmprofile-api/) — The drmProfile API from Kaltura, for drmprofile.
 - [Kaltura Export Csv API](https://apis.io/apis/kaltura/kaltura-export-csv-api/) — Export CSV service is used to manage CSV exports of objects
 - [Kaltura external Media API](https://apis.io/apis/kaltura/kaltura-external-media-api/) — External media service lets you upload and manage embed codes and external playable content
 - [Kaltura Group User API](https://apis.io/apis/kaltura/kaltura-group-user-api/) — Add & Manage GroupUser
-- [Kaltura media File API](https://apis.io/apis/kaltura/kaltura-media-file-api/) — The media File API from Kaltura — 4 operation(s) for media file.
+- [Kaltura media File API](https://apis.io/apis/kaltura/kaltura-media-file-api/) — The media File API from Kaltura, for media file.
 - [Kaltura Media Info API](https://apis.io/apis/kaltura/kaltura-media-info-api/) — Media Info service
-- [Kaltura Message Template API](https://apis.io/apis/kaltura/kaltura-message-template-api/) — The Message Template API from Kaltura — 2 operation(s) for message template.
-- [Kaltura Partner Configuration API](https://apis.io/apis/kaltura/kaltura-partner-configuration-api/) — The Partner Configuration API from Kaltura — 1 operation(s) for partner configuration.
-- [Kaltura Product Price API](https://apis.io/apis/kaltura/kaltura-product-price-api/) — The Product Price API from Kaltura — 1 operation(s) for product price.
+- [Kaltura Message Template API](https://apis.io/apis/kaltura/kaltura-message-template-api/) — The Message Template API from Kaltura, for message template.
+- [Kaltura Notification API](https://apis.io/apis/kaltura/kaltura-notification-api/) — The Notification API from Kaltura, for notification.
+- [Kaltura Partner Configuration API](https://apis.io/apis/kaltura/kaltura-partner-configuration-api/) — The Partner Configuration API from Kaltura, for partner configuration.
+- [Kaltura Product Price API](https://apis.io/apis/kaltura/kaltura-product-price-api/) — The Product Price API from Kaltura, for product price.
+- [Kaltura Report API](https://apis.io/apis/kaltura/kaltura-report-api/) — The Report API from Kaltura, for report.
+- [Kaltura Search History API](https://apis.io/apis/kaltura/kaltura-searchhistory-api/) — The searchHistory API from Kaltura, for searchhistory.
 - [Kaltura Server Node API](https://apis.io/apis/kaltura/kaltura-server-node-api/) — Server Node service
+- [Kaltura Session API](https://apis.io/apis/kaltura/kaltura-session-api/) — The Session API from Kaltura, for session.
 - [Kaltura Short Link API](https://apis.io/apis/kaltura/kaltura-short-link-api/) — Short link service
-- [Kaltura Transaction History API](https://apis.io/apis/kaltura/kaltura-transaction-history-api/) — The Transaction History API from Kaltura — 1 operation(s) for transaction history.
-- [Kaltura User Role API](https://apis.io/apis/kaltura/kaltura-user-role-api/) — The User Role API from Kaltura — 6 operation(s) for user role.
-- [Kaltura User Score API](https://apis.io/apis/kaltura/kaltura-user-score-api/) — The User Score API from Kaltura — 3 operation(s) for user score.
+- [Kaltura System API](https://apis.io/apis/kaltura/kaltura-system-api/) — The System API from Kaltura, for system.
+- [Kaltura Tag API](https://apis.io/apis/kaltura/kaltura-tag-api/) — The Tag API from Kaltura, for tag.
+- [Kaltura Transaction History API](https://apis.io/apis/kaltura/kaltura-transaction-history-api/) — The Transaction History API from Kaltura, for transaction history.
+- [Kaltura Upload Token API](https://apis.io/apis/kaltura/kaltura-uploadtoken-api/) — The uploadToken API from Kaltura, for uploadtoken.
+- [Kaltura User Role API](https://apis.io/apis/kaltura/kaltura-user-role-api/) — The User Role API from Kaltura, for user role.
+- [Kaltura User Score API](https://apis.io/apis/kaltura/kaltura-user-score-api/) — The User Score API from Kaltura, for user score.
 - [Kaltura x Internal API](https://apis.io/apis/kaltura/kaltura-x-internal-api/) — Internal Service is used for actions that are used internally in Kaltura applications and might be changed in the future without any notice.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/kaltura/](https://apis.io/graphqls/kaltura/kaltura-graphql/)
 
 #### Agentic access (1)
 
@@ -313,7 +307,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kaltura Agentic Access](https://apis.io/agentic-access/kaltura/kaltura-agentic-access/)
 
-#### JSON Schema (19)
+#### JSON Schema (133)
 
 The data models the API reads and writes.
 
@@ -327,15 +321,22 @@ The data models the API reads and writes.
 - [KalturaSchedulerConfig](https://apis.io/schemas/kaltura/KalturaSchedulerConfig/)
 - [KalturaUploadToken](https://apis.io/schemas/kaltura/KalturaUploadToken/)
 - [KalturaUser](https://apis.io/schemas/kaltura/KalturaUser/)
-- [KalturaAnnouncement](https://apis.io/schemas/kaltura/ott-KalturaAnnouncement/)
-- [KalturaAsset](https://apis.io/schemas/kaltura/ott-KalturaAsset/)
-- [KalturaBaseChannel](https://apis.io/schemas/kaltura/ott-KalturaBaseChannel/)
-- [KalturaEntitlement](https://apis.io/schemas/kaltura/ott-KalturaEntitlement/)
-- [KalturaHousehold](https://apis.io/schemas/kaltura/ott-KalturaHousehold/)
-- [KalturaMediaFile](https://apis.io/schemas/kaltura/ott-KalturaMediaFile/)
-- [KalturaOTTUser](https://apis.io/schemas/kaltura/ott-KalturaOTTUser/)
-- [KalturaRecording](https://apis.io/schemas/kaltura/ott-KalturaRecording/)
-- [KalturaSubscription](https://apis.io/schemas/kaltura/ott-KalturaSubscription/)
+- [KalturaAccessControlProfile](https://apis.io/schemas/kaltura/kaltura-kaltura-access-control-profile/)
+- [KalturaAccessControlProfileFilter](https://apis.io/schemas/kaltura/kaltura-kaltura-access-control-profile-filter/)
+- [KalturaAccessControlProfileListResponse](https://apis.io/schemas/kaltura/kaltura-kaltura-access-control-profile-list-response/)
+- [KalturaAnalyticsFilter](https://apis.io/schemas/kaltura/kaltura-kaltura-analytics-filter/)
+- [KalturaAnnotation](https://apis.io/schemas/kaltura/kaltura-kaltura-annotation/)
+- [KalturaAnnotationListResponse](https://apis.io/schemas/kaltura/kaltura-kaltura-annotation-list-response/)
+- [KalturaAnnouncement](https://apis.io/schemas/kaltura/kaltura-kaltura-announcement/)
+- [KalturaAnnouncementFilter](https://apis.io/schemas/kaltura/kaltura-kaltura-announcement-filter/)
+- [KalturaAnnouncementListResponse](https://apis.io/schemas/kaltura/kaltura-kaltura-announcement-list-response/)
+- [KalturaAppToken](https://apis.io/schemas/kaltura/kaltura-kaltura-app-token/)
+- [KalturaAppToken](https://apis.io/schemas/kaltura/kaltura-kaltura-app-token-2/)
+- [KalturaAppTokenFilter](https://apis.io/schemas/kaltura/kaltura-kaltura-app-token-filter/)
+- [KalturaAppTokenListResponse](https://apis.io/schemas/kaltura/kaltura-kaltura-app-token-list-response/)
+- [KalturaAsset](https://apis.io/schemas/kaltura/kaltura-kaltura-asset/)
+- [KalturaAssetComment](https://apis.io/schemas/kaltura/kaltura-kaltura-asset-comment/)
+- …and 108 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -397,11 +398,43 @@ Postman and Open Collection request collections.
 - [Kaltura OTT accessControl bulkUpload API](https://apis.io/collections/kaltura/open-kaltura-bulkupload-api/)
 - …and 197 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (222)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Kaltura Access Control Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-access-control-api-phrasing-overlay/)
+- [Kaltura Accesscontrolprofile Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-accesscontrolprofile-api-phrasing-overlay/)
+- [Kaltura Admin User Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-admin-user-api-phrasing-overlay/)
+- [Kaltura Analytics Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-analytics-api-phrasing-overlay/)
+- [Kaltura Annotation Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-annotation-api-phrasing-overlay/)
+- [Kaltura Announcement Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-announcement-api-phrasing-overlay/)
+- [Kaltura Apptoken Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-apptoken-api-phrasing-overlay/)
+- [Kaltura Aspera Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-aspera-api-phrasing-overlay/)
+- [Kaltura Asset Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-asset-api-phrasing-overlay/)
+- [Kaltura Assetcomment Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-assetcomment-api-phrasing-overlay/)
+- [Kaltura Assetfile Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-assetfile-api-phrasing-overlay/)
+- [Kaltura Assethistory Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-assethistory-api-phrasing-overlay/)
+- [Kaltura Assetstatistics Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-assetstatistics-api-phrasing-overlay/)
+- [Kaltura Assetstruct Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-assetstruct-api-phrasing-overlay/)
+- [Kaltura Attachmentasset Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-attachmentasset-api-phrasing-overlay/)
+- [Kaltura Attuverse Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-attuverse-api-phrasing-overlay/)
+- [Kaltura Audit Trail Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-audit-trail-api-phrasing-overlay/)
+- [Kaltura Avn Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-avn-api-phrasing-overlay/)
+- [Kaltura Baseentry Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-baseentry-api-phrasing-overlay/)
+- [Kaltura Batch Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-batch-api-phrasing-overlay/)
+- [Kaltura Batchcontrol Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-batchcontrol-api-phrasing-overlay/)
+- [Kaltura Beacon Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-beacon-api-phrasing-overlay/)
+- [Kaltura Bookmark Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-bookmark-api-phrasing-overlay/)
+- [Kaltura Bulk Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-bulk-api-phrasing-overlay/)
+- [Kaltura Bulkupload Api Phrasing Overlay](https://apis.io/overlays/kaltura/kaltura-bulkupload-api-phrasing-overlay/)
+- …and 197 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Kaltura — jsonschema rules](https://apis.io/rules/kaltura/kaltura-jsonschema-spectral-rules/)
+- [Kaltura API Rules](https://apis.io/rules/kaltura/kaltura-rules/)
 
 #### Security (2)
 
@@ -434,24 +467,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://corp.kaltura.com/)
 - [Documentation](https://developer.kaltura.com/)
+- [Getting started](https://docs.kaltura.com/docs/getting-started/authentication/ks-overview)
 - [Pricing](https://corp.kaltura.com/pricing/)
+- [Support](https://knowledge.kaltura.com/help/content-hubs)
 - [Blog](https://corp.kaltura.com/blog/)
+- [Privacy policy](https://corp.kaltura.com/legal/privacy/privacy-policy/)
 - [Status](https://status.kaltura.com/)
 
 ## API Evangelist rating
 
-**Kin Score 43.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 52.8 |
+| Discoverability | 73.2 |
+| Contract quality | 62.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 21.3** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -476,8 +512,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kaltura/](https://apis.io/providers/kaltura/).
 
