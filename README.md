@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kaltura is an open-source video platform providing REST APIs for video management, live streaming, transcoding, player customization, analytics, and virtual classroom integrations. Developers can ingest, process, deliver, and monetize video content at scale across web, mobile, and OTT environments.
+Kaltura is an enterprise‑grade video platform that offers a comprehensive suite of REST APIs for video management, live streaming, transcoding, player customization, analytics, virtual classrooms, and AI‑driven avatar experiences. It enables developers to ingest, process, deliver, and monetize video content at scale across web, mobile, and OTT environments, while providing tools for interactive digital experiences, AI avatars, and adaptive learning journeys for enterprises.
 
 **Areas:** Video · Live Streaming · Transcoding · Media Management · Player · Analytics · Virtual Classroom · OTT · Open Source
 
@@ -307,7 +307,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kaltura Agentic Access](https://apis.io/agentic-access/kaltura/kaltura-agentic-access/)
 
-#### JSON Schema (133)
+#### JSON Schema (290)
 
 The data models the API reads and writes.
 
@@ -336,7 +336,7 @@ The data models the API reads and writes.
 - [KalturaAppTokenListResponse](https://apis.io/schemas/kaltura/kaltura-kaltura-app-token-list-response/)
 - [KalturaAsset](https://apis.io/schemas/kaltura/kaltura-kaltura-asset/)
 - [KalturaAssetComment](https://apis.io/schemas/kaltura/kaltura-kaltura-asset-comment/)
-- …and 108 more published on APIs.io
+- …and 265 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -468,6 +468,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://corp.kaltura.com/)
 - [Documentation](https://developer.kaltura.com/)
 - [Getting started](https://docs.kaltura.com/docs/getting-started/authentication/ks-overview)
+- [API reference](https://developer.kaltura.com/api-docs/)
 - [Pricing](https://corp.kaltura.com/pricing/)
 - [Support](https://knowledge.kaltura.com/help/content-hubs)
 - [Blog](https://corp.kaltura.com/blog/)
